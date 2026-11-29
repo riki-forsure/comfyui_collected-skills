@@ -54,7 +54,9 @@
 
 已在 Codex 设置每天 **北京时间 04:00** 的搜索任务。调度由 Codex 自动化执行；本仓库保存规则与发现结果，克隆仓库不会自动创建该任务。
 
-最新归档：[2026-11-29 每日社区发现](daily/2026-11-29/README.md)，已归档9项，含World Streets v3／v4、Krea人像与LoRA、PiD解码、旧照批修和H3动作扩写。Sena404新增投稿34／片内44，UID入口、部分Reddit列表、B站字幕和Civitai配方受限。
+最新归档：[2026-11-30 每日社区发现](daily/2026-11-30/README.md)，已归档 9 项，含 Kandinsky GGUF、H3 量化、World Streets v4.1、水彩转绘与分区海报。Sena404 投稿页恢复，维持投稿第 34 期／片内第 44 期。部分列表、字幕、附件与逐图配方受限。
+
+此前归档：[2026-11-29 每日社区发现](daily/2026-11-29/README.md)，已归档9项，含World Streets v3／v4、Krea人像与LoRA、PiD解码、旧照批修和H3动作扩写。Sena404新增投稿34／片内44，UID入口、部分Reddit列表、B站字幕和Civitai配方受限。
 
 此前归档：[2026-11-28 每日社区发现](daily/2026-11-28/README.md)，已归档8项，含Ming设计、MOSS小编码器、Anima姿态、双基座画风、漫画、提示组织及表情调整。Sena404的UID入口受限，关键词范围仍见投稿33／片内43。部分Reddit列表、B站字幕及Civitai逐图配置受限。
 
